@@ -159,7 +159,7 @@ ggsave("Chart_1_Final.png", plot = line_chart, width = 10, height = 6, dpi = 300
 
 
 # ==============================================================================
-# VISUALISATION 2: BOXPLOT (UNCHANGED – ALREADY STRONG)
+# VISUALISATION 2: BOXPLOT
 # ==============================================================================
 cat("Generating Boxplot...\n")
 
